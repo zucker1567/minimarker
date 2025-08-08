@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super-Mer Express</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans">
+  <!-- Barra de navegación -->
+  <nav class="bg-green-600 shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center">
+        <img src="./logo.png" alt="Logo" class="h-10 mr-2">
+        <span class="text-white font-bold text-xl">Super-Mer </span>
+      </div>
+      
+      <div class="hidden md:flex space-x-6">
+        <a href="#" class="text-white hover:text-green-200 transition">Inicio</a>
+        <a href="#productos" class="text-white hover:text-green-200 transition">Productos</a>
+        <a href="#ofertas" class="text-white hover:text-green-200 transition">Ofertas</a>
+      </div>
+      
+      <div class="flex items-center space-x-4">
+        <button class="p-2 text-white hover:bg-green-700 rounded-full">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="p-2 text-white hover:bg-green-700 rounded-full">
+          <i class="fas fa-user"></i>
+        </button>
+        <button class="relative p-2 text-white hover:bg-green-700 rounded-full">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner principal -->
+  <section class="bg-gradient-to-r from-green-500 to-green-600 text-white py-16">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-8 md:mb-0">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Tu mercado a un clic</h1>
+        <p class="text-xl mb-6">Productos frescos entregados en tu hogar</p>
+        <button class="bg-white text-green-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition">
+          Ver productos
+        </button>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://via.placeholder.com/500x300" alt="Supermercado" class="rounded-lg shadow-xl max-w-md">
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Nuestras Categorías</h2>
+      
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+        <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition p-4 text-center cursor-pointer animate-fade-in">
+          <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-3">
+            <i class="fas fa-wine-bottle text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="font-semibold">Bebidas</h3>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition p-4 text-center cursor-pointer animate-fade-in">
+          <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-3">
+            <i class="fas fa-cheese text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="font-semibold">Lácteos</h3>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition p-4 text-center cursor-pointer animate-fade-in">
+          <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-3">
+            <i class="fas fa-drumstick-bite text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="font-semibold">Carnes</h3>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition p-4 text-center cursor-pointer animate-fade-in">
+          <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-3">
+            <i class="fas fa-apple-alt text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="font-semibold">Frutas</h3>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition p-4 text-center cursor-pointer animate-fade-in">
+          <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-3">
+            <i class="fas fa-carrot text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="font-semibold">Verduras</h3>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition p-4 text-center cursor-pointer animate-fade-in">
+          <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-3">
+            <i class="fas fa-broom text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="font-semibold">Limpieza</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Productos destacados -->
+  <section id="productos" class="py-12 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Productos Destacados</h2>
+      
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition animate-fade-in">
+          <div class="relative pt-[100%] bg-gray-100">
+            <img src="https://via.placeholder.com/300" alt="Producto" class="absolute top-0 left-0 w-full h-full object-contain p-4">
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 mb-1">Leche Entera 1L</h3>
+            <p class="text-gray-600 text-sm mb-2">Gloria</p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-green-600">S/ 4.50</span>
+              <button class="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full">
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition animate-fade-in">
+          <div class="relative pt-[100%] bg-gray-100">
+            <img src="https://via.placeholder.com/300" alt="Producto" class="absolute top-0 left-0 w-full h-full object-contain p-4">
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 mb-1">Arroz Costeño 5kg</h3>
+            <p class="text-gray-600 text-sm mb-2">Extra</p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-green-600">S/ 18.90</span>
+              <button class="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full">
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Más productos... -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Ofertas especiales -->
+  <section id="ofertas" class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Ofertas Especiales</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-gradient-to-r from-yellow-400 to-yellow-500 rounded-xl shadow-lg overflow-hidden">
+          <div class="p-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/3 mb-4 md:mb-0 flex justify-center">
+              <img src="https://via.placeholder.com/150" alt="Oferta" class="h-32 object-contain">
+            </div>
+            <div class="md:w-2/3 md:pl-6">
+              <h3 class="text-xl font-bold text-white mb-2">2x1 en Gaseosas</h3>
+              <p class="text-yellow-100 mb-4">Llévate 2 gaseosas Coca-Cola de 3L por solo S/ 12.00</p>
+              <button class="bg-white text-yellow-600 hover:bg-gray-100 px-6 py-2 rounded-lg font-semibold">
+                Aprovechar oferta
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-gradient-to-r from-red-400 to-red-500 rounded-xl shadow-lg overflow-hidden">
+          <div class="p-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/3 mb-4 md:mb-0 flex justify-center">
+              <img src="https://via.placeholder.com/150" alt="Oferta" class="h-32 object-contain">
+            </div>
+            <div class="md:w-2/3 md:pl-6">
+              <h3 class="text-xl font-bold text-white mb-2">Pack Familiar</h3>
+              <p class="text-red-100 mb-4">Arroz, aceite, azúcar y menestras por solo S/ 45.90</p>
+              <button class="bg-white text-red-600 hover:bg-gray-100 px-6 py-2 rounded-lg font-semibold">
+                Aprovechar oferta
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <img src="./logo.png" alt="Logo" class="h-10 mb-4">
+          <p class="text-gray-400"></p>
+        </div>
+        
+        
+       
+      </div>
+      
+      <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+        <p>© 2025 MiniMarket Express. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

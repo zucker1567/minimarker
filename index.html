@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super-Mer</title>
+    <script src="./main.js" defer></script>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+    <header class="bg-sky-700">
+        <nav class="flex">
+            <button>
+                <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6H6m12 4H6m12 4H6m12 4H6"/>
+                </svg>
+            </button>
+            <img src="./logo.png" width="60" alt="" class="rounded-[45%] flex">
+            <div>
+                but
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div id="cargando" class="loading hidden">Cargando...
+                <div class="carrusel">
+                <div class="slide"></div>
+                <div class="slide"></div>
+                <div class="slide"></div>
+            </div>
+            </div>
+        </section>
+        <h1 class="text-2xl font-bold">Lista de productos</h1>
+        <div id="productos" class="mt-4 space-y-2"></div>
+        <section class="py-3 overflow-hidden">
+            <div class="container mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white">
+                Categorías
+            </h2>
+            <div class="relative">
+                <div
+                id="categorias-filtros"
+                class="whitespace-nowrap overflow-x-hidden"
+                >
+                <!-- Las categorías se insertarán aquí dinámicamente -->
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        
+
+    </footer>
+</body>
+</html>
